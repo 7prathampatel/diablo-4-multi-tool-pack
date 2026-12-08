@@ -147,4 +147,4 @@ whole thing is rebuilt each patch anyway, that difference is small.
 
 ---
 
-*diablo-4-multi-tool-pack · Updated 2026-12-07 · Shared under the MIT License*
+*diablo-4-multi-tool-pack · Updated 2026-12-08 · Shared under the MIT License*
